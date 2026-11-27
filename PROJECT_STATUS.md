@@ -78,7 +78,19 @@ Do not change these without asking the user first.
 | 7 | Verify on another laptop / real reboot | Not started |
 | 8 | 32-bit build | Deferred (only if a user needs it) |
 
-## Current Status (last updated: 2026-11-13)
+## Current Status (last updated: 2026-11-27)
+
+**2026-11-27, laptop handover:** the original laptop (a company machine) was
+being returned. Before handover, the repo was checked: no uncommitted or
+unpushed work on any branch, no secrets or company data in the files or the
+history, and all commits use a personal email. The user chose to keep the repo
+**public** (it hosts the friends' download link). Not in git and not on GitHub,
+by design: `dist/` (rebuild it with README steps), `photos/`, `avatars/` (the
+original MP4) and `%APPDATA%\WaterReminder\reminder_video.mp4`. The user was told
+to copy the personal media to Google Drive. To continue: `git clone` the repo,
+`git checkout desktop-app`, `py -m pip install pillow av pyinstaller`, build,
+then use Add video to re-add the video. Release v1.1 was still unpublished; the
+zip has to be rebuilt on the new laptop first.
 
 **2026-11-13:** the user found the looping video talking for the whole 30
 minutes when they were away from the laptop. They said they had fixed this on
